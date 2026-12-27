@@ -23,11 +23,16 @@ def C_loss(R1, R2):
     loss = torch.nn.MSELoss()(R1, R2) 
     return loss
 
-def R_loss(L1, R1, im1, X1):
+def R_loss(L1, R1, im1, X1, use_tv=True, use_l0=True):
     max_rgb1, _ = torch.max(im1, 1)
     max_rgb1 = max_rgb1.unsqueeze(1) 
     loss1 = torch.nn.MSELoss()(L1*R1, X1) + torch.nn.MSELoss()(R1, X1/L1.detach())
-    loss2 = torch.nn.MSELoss()(L1, max_rgb1) + tv_loss(L1)
+    if use_l0:
+        loss2 = torch.nn.MSELoss()(L1, max_rgb1)
+    else:
+        loss2 = 0
+    if use_tv:
+        loss2 = loss2 + tv_loss(L1)
     return loss1 + loss2
 
 def P_loss(im1, X1):

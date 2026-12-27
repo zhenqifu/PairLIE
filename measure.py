@@ -1,5 +1,15 @@
 import os
-os.environ['CUDA_VISIBLE_DEVICES'] = "3"
+os.environ['CUDA_VISIBLE_DEVICES'] = "0"
+_ROOT = os.path.dirname(os.path.abspath(__file__))
+os.environ.setdefault('MIOPEN_USER_DB_PATH', os.path.join(_ROOT, '.miopen_db'))
+os.environ.setdefault('MIOPEN_CUSTOM_CACHE_DIR', os.path.join(_ROOT, '.miopen_db'))
+os.environ.setdefault('MIOPEN_FIND_MODE', 'FAST')
+os.environ.setdefault('TORCH_HOME', os.path.join(_ROOT, '.torch_cache'))
+# 用户 Temp 里的 OneDrive 重解析点会让 HIP 在 amdhip64_7.dll 内原生崩溃。
+_TEMP_DIR = os.path.join(_ROOT, '.tmp_hip')
+os.makedirs(_TEMP_DIR, exist_ok=True)
+os.environ['TEMP'] = _TEMP_DIR
+os.environ['TMP'] = _TEMP_DIR
 import torch
 import glob
 import cv2
@@ -69,7 +79,7 @@ def metrics(im_dir, label_dir):
         n += 1
         im1 = Image.open(item).convert('RGB') 
 
-        name = item.split('/')[-1]
+        name = os.path.basename(item)
         # name = name.split('_')[0] + '.JPG'              # for SICE
 
         im2 = Image.open(label_dir + name).convert('RGB')
@@ -99,10 +109,10 @@ def metrics(im_dir, label_dir):
 if __name__ == '__main__':
 
     im_dir = 'results/LOL/I/*.png'
-    label_dir = '../dataset/LIE/LOL-test/reference/'
+    label_dir = '.dataset/PairLIE-testing-dataset/LOL-test/reference/'
 
     # im_dir = 'results/SICE/I/*.JPG'
-    # label_dir = '../dataset/LIE/SICE-test/label/'
+    # label_dir = '.dataset/PairLIE-testing-dataset/SICE-test/label/'
 
     avg_psnr, avg_ssim, avg_lpips = metrics(im_dir, label_dir)
     print("===> Avg.PSNR: {:.4f} dB ".format(avg_psnr))
