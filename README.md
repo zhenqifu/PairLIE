@@ -166,7 +166,6 @@ python make_compare.py
 | Python | 3.11.9 |
 | 训练耗时 | 9.6–12.6 s/epoch，400 epoch ≈ 64 分钟 |
 
-**注意**：系统级 ROCm 7.1（`C:\Program Files\AMD\ROCm\7.1`）会干扰 pip 包自带的 rocm-sdk，需要清掉 `HIP_PATH`。
 
 ---
 
@@ -186,8 +185,6 @@ python make_compare.py
 | `成果总结.md` | 复现与消融的完整结论 |
 | `遇到的困难.md` | 塌缩机理与论文核查记录 |
 | `优化备忘录.md` | 后续可做的优化项（A 类涨点 / B 类提速） |
-
-**未上传**：`.dataset/`（199 MB）、`.venv/`、`results/{各配置}/` 出图目录（87 MB）、中间检查点。权重只保留 `weights/PairLIE.pth` 与最终配置的 `epoch_400.pth`。
 
 ---
 
