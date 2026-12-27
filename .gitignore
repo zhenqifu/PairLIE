@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 数据集（体积大，见 README 的 Google Drive 链接）
+.dataset/
+
+# 缓存
+.torch_cache/
+.miopen_db/
+.tmp_hip/
+
+# 中间检查点与备份
+*.bak
+*.pt
+
+# 各配置的出图目录（体积大，只保留精选结果文件）
+results/*/
+
+# 系统文件
+.DS_Store
+Thumbs.db

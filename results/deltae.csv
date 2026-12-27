@@ -1,0 +1,8 @@
+﻿time,config,dataset,DeltaE
+,baseline,LOL,10.8018
+,selftrain,LOL,10.9917
+,no_c,LOL,13.5276
+,no_tv,LOL,16.4132
+,no_p,LOL,40.5321
+,no_pnet,LOL,12.5210
+,baseline,SICE,7.8276

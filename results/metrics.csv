@@ -1,0 +1,18 @@
+﻿time,config,dataset,epoch,weights,PSNR,SSIM,LPIPS,paper_PSNR,dPSNR
+2026-12-26 11:58:39,baseline,LOL,0,C:\Users\Rapture\Desktop\PiarLIE\weights\PairLIE.pth,19.5139,0.7359,0.2477,19.51,+0.0039
+2026-12-26 14:49:35,selftrain,LOL,400,C:\Users\Rapture\Desktop\PiarLIE\weights\selftrain_epoch_400.pth,19.4338,0.7367,0.2546,19.51,-0.0762
+2026-12-26 17:07:40,no_c,LOL,400,C:\Users\Rapture\Desktop\PiarLIE\weights\no_c_epoch_400.pth,17.7423,0.5733,0.3756,19.51,-1.7677
+2026-12-26 18:33:05,no_p,LOL,400,C:\Users\Rapture\Desktop\PiarLIE\weights\no_p_epoch_400.pth,6.6841,0.0846,1.0196,19.51,-12.8259
+2026-12-26 18:35:13,no_tv,LOL,400,C:\Users\Rapture\Desktop\PiarLIE\weights\no_tv_epoch_400.pth,15.6017,0.6962,0.2957,19.51,-3.9083
+2026-12-26 18:39:06,no_p,LOL,140,weights/no_p_epoch_140.pth,6.7835,0.1007,0.9890,19.51,-12.7265
+2026-12-26 18:40:56,no_p,LOL,160,weights/no_p_epoch_160.pth,6.7955,0.1026,0.9928,19.51,-12.7145
+2026-12-26 18:42:45,no_p,LOL,200,weights/no_p_epoch_200.pth,6.7448,0.0946,1.0011,19.51,-12.7652
+2026-12-26 18:44:35,no_p,LOL,300,weights/no_p_epoch_300.pth,6.7407,0.0955,1.0108,19.51,-12.7693
+2026-12-26 18:46:31,no_p,LOL,20,weights/no_p_epoch_20.pth,7.1899,0.1701,1.0044,19.51,-12.3201
+2026-12-26 18:48:22,no_p,LOL,40,weights/no_p_epoch_40.pth,6.8559,0.1144,1.0151,19.51,-12.6541
+2026-12-26 18:50:12,no_p,LOL,60,weights/no_p_epoch_60.pth,6.3798,0.0185,1.0196,19.51,-13.1302
+2026-12-26 18:52:01,no_p,LOL,80,weights/no_p_epoch_80.pth,6.3798,0.0185,1.0196,19.51,-13.1302
+2026-12-26 18:54:13,no_p,LOL,100,weights/no_p_epoch_100.pth,6.3798,0.0185,1.0196,19.51,-13.1302
+2026-12-27 11:56:37,no_p50,LOL,50,C:\Users\Rapture\Desktop\PiarLIE\weights\no_p50_epoch_50.pth,6.6095,0.0690,1.0006,19.51,-12.9005
+2026-12-27 11:58:25,no_pnet,LOL,50,C:\Users\Rapture\Desktop\PiarLIE\weights\no_pnet_epoch_50.pth,19.2965,0.7231,0.2964,19.51,-0.2135
+2026-12-27 13:10:54,baseline,SICE,0,C:\Users\Rapture\Desktop\PiarLIE\weights\PairLIE.pth,21.3393,0.8434,0.2150,21.32,+0.0193
